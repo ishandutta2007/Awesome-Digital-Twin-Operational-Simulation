@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Simulation & Ontology Modeling](https://palantir.com)**  
-
-  Enterprise digital twin and operational simulation platform enabling organizations to model supply chains, manufacturing plants, and logistics networks over live ERP/IoT data and run multi-variable "what-if" scenarios.
-
-
-
-- **[AnyLogic](https://anylogic.com)**  
-
-  Leading multi-method simulation modeling platform combining discrete-event, agent-based, and system dynamics modeling in a single environment for supply chain, manufacturing, and pedestrian/traffic twins.
-
-
-
-- **[Simio](https://simio.com)**  
-
-  3D object-oriented discrete-event simulation and digital twin software engineered for real-time production scheduling, factory throughput optimization, and risk-based capacity planning.
-
-
-
-- **[FlexSim (Autodesk)](https://flexsim.com)**  
-
-  3D discrete-event simulation and modeling software specialized in manufacturing lines, warehouse automation, material handling, and healthcare operational workflows.
-
-
-
-- **[Arena Simulation (Rockwell Automation)](https://rockwellautomation.com)**  
-
-  Industry-standard discrete-event simulation software built on the SIMAN engine for modeling complex industrial processes, queuing systems, and supply chain operations.
-
-
-
-- **[Simul8](https://simul8.com)**  
-
-  Fast, cloud-enabled process simulation platform enabling operational teams to build visual workflow twins, test bottleneck removals, and optimize resource utilization.
-
-
-
-- **[Applied Intuition](https://appliedintuition.com)**  
-
-  Cloud and on-premises simulation, validation, and digital twin toolchain for autonomous vehicles, defense autonomy, and software-defined vehicle perception/planning testing.
-
-
-
-- **[Ansys Twin Builder & Simulation Suite](https://ansys.com)**  
-
-  Comprehensive engineering simulation and hybrid digital twin platform uniting multiphysics solvers (CFD, FEA, electromagnetics) with live IIoT sensor feeds for predictive maintenance.
-
-
-
-- **[MathWorks Simulink & Simscape](https://mathworks.com)**  
-
-  Industry-benchmark model-based design and multidomain simulation environment for dynamical systems, control loops, digital twins, and automated embedded code generation.
-
-
-
-- **[NVIDIA Omniverse](https://nvidia.com)**  
-
-  Real-time 3D OpenUSD collaboration and physically accurate digital twin simulation platform powered by RTX ray tracing and PhysX for industrial factories and robotics training.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Simulation & Ontology Modeling](https://palantir.com)** | Enterprise digital twin and operational simulation platform enabling organizations to model supply chains, manufacturing plants, and logistics networks over live ERP/IoT data and run multi-variable "what-if" scenarios. | Enterprise contracts (quote-based; Developer Tier is $0) | **Developer Tier (Free forever):** Up to ~5 team members, ~50–60 ontology object/action types, strict compute/storage caps, and per-user LLM TPM/RPM rate limits. |
+| **[AnyLogic](https://anylogic.com)** | Leading multi-method simulation modeling platform combining discrete-event, agent-based, and system dynamics modeling in a single environment for supply chain, manufacturing, and pedestrian/traffic twins. | University Researcher ~$699+; Commercial Professional ~$3,100–$18,900+ | **Personal Learning Edition (Free forever):** Max 10 agent types, 200 agent populations/flowchart blocks per agent, 50,000 dynamic agents, and 5 model-time hours for animated runs. |
+| **[Simio](https://simio.com)** | 3D object-oriented discrete-event simulation and digital twin software engineered for real-time production scheduling, factory throughput optimization, and risk-based capacity planning. | Commercial ~$500–$3,000+/user/month (quote-based) | **30-day Free Trial:** Automatic expiration after 30 days; minor model size/run caps; models saved in trial mode cannot be opened in commercial/academic versions. |
+| **[FlexSim (Autodesk)](https://flexsim.com)** | 3D discrete-event simulation and modeling software specialized in manufacturing lines, warehouse automation, material handling, and healthcare operational workflows. | ~$6,000/year standalone (or ~33 Autodesk Flex tokens/day, ~$99/day) | **FlexSim Express (Free forever):** Capped at 30 3D objects with disabled advanced logic/node-tree editing; **Student:** 50 3D objects and 125 process flow activities. |
+| **[Arena Simulation (Rockwell Automation)](https://rockwellautomation.com)** | Industry-standard discrete-event simulation software built on the SIMAN engine for modeling complex industrial processes, queuing systems, and supply chain operations. | Enterprise commercial (quote-based via Rockwell Automation) | **Student / Demo Edition (Free forever):** Strictly non-commercial/educational use; capped module/entity counts for textbook-scale models only. |
+| **[Simul8](https://simul8.com)** | Fast, cloud-enabled process simulation platform enabling operational teams to build visual workflow twins, test bottleneck removals, and optimize resource utilization. | Starts at ~$250/user/month (Project tier, billed annually) | **14–30 day Free Trial:** Time-limited evaluation window (extensions available on request); limits advanced enterprise collaboration, SQL integrations, and parallel processing. |
+| **[Applied Intuition](https://appliedintuition.com)** | Cloud and on-premises simulation, validation, and digital twin toolchain for autonomous vehicles, defense autonomy, and software-defined vehicle perception/planning testing. | Enterprise contracts (quote-based; typically $100,000+/year) | **No self-serve free trial:** Evaluation requires contacting sales for a guided product demonstration and custom pilot. |
+| **[Ansys Twin Builder & Simulation Suite](https://ansys.com)** | Comprehensive engineering simulation and hybrid digital twin platform uniting multiphysics solvers (CFD, FEA, electromagnetics) with live IIoT sensor feeds for predictive maintenance. | Enterprise commercial (quote-based via Ansys/partners) | **Student Edition (Free 12-month renewable):** Capped at 15 components per design, S-parameter matrix size of 10, and restricted Twin/FMU export & co-simulation. |
+| **[MathWorks Simulink & Simscape](https://mathworks.com)** | Industry-benchmark model-based design and multidomain simulation environment for dynamical systems, control loops, digital twins, and automated embedded code generation. | Home ~$149; Student ~$99; Commercial ~$2,000–$3,000+/year | **30-day Free Trial:** Full access to MATLAB, Simulink, and 80+ toolboxes (including Simscape) for 30 days; **MATLAB Online Basic (Free forever):** 20 hours/month with limited toolboxes. |
+| **[NVIDIA Omniverse](https://nvidia.com)** | Real-time 3D OpenUSD collaboration and physically accurate digital twin simulation platform powered by RTX ray tracing and PhysX for industrial factories and robotics training. | $0 (Free for development and production; NVIDIA AI Enterprise for paid SLA support) | **Free forever (Production & Dev):** Full platform and Nucleus access for teams of any size with no software license fees; community support only (forums/Discord). |
 
 
 
