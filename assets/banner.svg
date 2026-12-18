@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#091326" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="14" fill="url(#gridPattern)" opacity="0.6" />
+
+  <!-- Animated Background Nodes & Telemetry Flows (Behind Text) -->
+  <g opacity="0.45">
+    <circle cx="140" cy="80" r="65" fill="#38bdf8" opacity="0.08">
+      <animate attributeName="r" values="60;75;60" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="240" r="85" fill="#34d399" opacity="0.08">
+      <animate attributeName="r" values="80;95;80" dur="7s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated Simulation Flow Lines -->
+    <path d="M 40 260 Q 300 180 600 250 T 1160 220" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 70 Q 350 130 650 60 T 1160 90" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="24" dur="2.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Orbiting Twin Nodes -->
+    <circle cx="120" cy="160" r="5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cy" values="160;135;160" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="150" r="6" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="cy" values="150;175;150" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never occluded) -->
+  <g>
+    <rect x="80" y="62" width="1040" height="196" rx="12" fill="#0b1120" fill-opacity="0.72" stroke="#1e293b" stroke-width="1" />
+    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#accentGrad)">
+      Awesome Digital Twin &amp; Operational Simulation
+    </text>
+    <text x="600" y="176" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms, Discrete-Event &amp; Agent-Based Simulators, Physics Engines &amp; IIoT Twins
+    </text>
+    <text x="600" y="216" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#94a3b8" letter-spacing="1.5">
+      DIGITAL TWINS  •  DES &amp; ABM  •  ROBOTICS &amp; PHYSICS  •  AUTONOMOUS SYSTEMS  •  INDUSTRIAL IOT
+    </text>
+  </g>
+</svg>
