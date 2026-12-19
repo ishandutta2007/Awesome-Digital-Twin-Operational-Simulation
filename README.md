@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Digital-Twin-Operational-Simulation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Twin-Operational-Simulation?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Twin-Operational-Simulation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Twin-Operational-Simulation?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -56,61 +56,61 @@ The global **Digital Twin** market is valued at approximately **$47B–$49B in 2
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Genesis (`Genesis-Embodied-AI/Genesis`)](https://github.com/Genesis-Embodied-AI/Genesis)** [![GitHub stars](https://img.shields.io/github/stars/Genesis-Embodied-AI/Genesis?style=social&color=white)](https://github.com/Genesis-Embodied-AI/Genesis/stargazers)  
+- **[Genesis (`Genesis-Embodied-AI/Genesis`)](https://github.com/Genesis-Embodied-AI/Genesis)** [![GitHub_Stars](https://img.shields.io/github/stars/Genesis-Embodied-AI/Genesis?style=social&color=white)](https://github.com/Genesis-Embodied-AI/Genesis/stargazers)  
   Ultra-fast, universal physics platform for robotics, embodied AI, and physical digital twin simulation built in Python with GPU-accelerated solvers.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, event-driven open-source flow programming tool frequently used to wire MQTT/OPC-UA industrial sensors into real-time digital twin state models.
 
-- **[ThingsBoard (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+- **[ThingsBoard (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub_Stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
   Open-source IoT platform providing real-time device telemetry ingestion, rule-engine state synchronization, and interactive digital twin dashboards.
 
-- **[MuJoCo (`google-deepmind/mujoco`)](https://github.com/google-deepmind/mujoco)** [![GitHub stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=social&color=white)](https://github.com/google-deepmind/mujoco/stargazers)  
+- **[MuJoCo (`google-deepmind/mujoco`)](https://github.com/google-deepmind/mujoco)** [![GitHub_Stars](https://img.shields.io/github/stars/google-deepmind/mujoco?style=social&color=white)](https://github.com/google-deepmind/mujoco/stargazers)  
   Fast, accurate open-source physics engine engineered for robotics, biomechanics, reinforcement learning, and contact-rich manipulation digital twins.
 
-- **[CARLA (`carla-simulator/carla`)](https://github.com/carla-simulator/carla)** [![GitHub stars](https://img.shields.io/github/stars/carla-simulator/carla?style=social&color=white)](https://github.com/carla-simulator/carla/stargazers)  
+- **[CARLA (`carla-simulator/carla`)](https://github.com/carla-simulator/carla)** [![GitHub_Stars](https://img.shields.io/github/stars/carla-simulator/carla?style=social&color=white)](https://github.com/carla-simulator/carla/stargazers)  
   Open-source autonomous driving simulator built on Unreal Engine providing hyper-realistic urban digital twins, dynamic weather, traffic agents, and sensor suites for ADAS/AV validation.
 
-- **[NVIDIA Isaac Lab (`isaac-sim/IsaacLab`)](https://github.com/isaac-sim/IsaacLab)** [![GitHub stars](https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=social&color=white)](https://github.com/isaac-sim/IsaacLab/stargazers)  
+- **[NVIDIA Isaac Lab (`isaac-sim/IsaacLab`)](https://github.com/isaac-sim/IsaacLab)** [![GitHub_Stars](https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=social&color=white)](https://github.com/isaac-sim/IsaacLab/stargazers)  
   Unified, modular open-source framework for robot learning, reinforcement learning, and physical digital twin simulation built on NVIDIA Isaac Sim.
 
-- **[OpenUSD (`PixarAnimationStudios/OpenUSD`)](https://github.com/PixarAnimationStudios/OpenUSD)** [![GitHub stars](https://img.shields.io/github/stars/PixarAnimationStudios/OpenUSD?style=social&color=white)](https://github.com/PixarAnimationStudios/OpenUSD/stargazers)  
+- **[OpenUSD (`PixarAnimationStudios/OpenUSD`)](https://github.com/PixarAnimationStudios/OpenUSD)** [![GitHub_Stars](https://img.shields.io/github/stars/PixarAnimationStudios/OpenUSD?style=social&color=white)](https://github.com/PixarAnimationStudios/OpenUSD/stargazers)  
   Foundational open-source 3D scene description framework and ecosystem enabling interoperable, large-scale industrial digital twin scenes across tools.
 
-- **[SUMO (`eclipse-sumo/sumo`)](https://github.com/eclipse-sumo/sumo)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-sumo/sumo?style=social&color=white)](https://github.com/eclipse-sumo/sumo/stargazers)  
+- **[SUMO (`eclipse-sumo/sumo`)](https://github.com/eclipse-sumo/sumo)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-sumo/sumo?style=social&color=white)](https://github.com/eclipse-sumo/sumo/stargazers)  
   Microscopic, continuous-space open-source traffic and multimodal mobility simulator capable of modeling city-scale road networks, public transit, and EV charging grids.
 
-- **[Mesa (`projectmesa/mesa`)](https://github.com/projectmesa/mesa)** [![GitHub stars](https://img.shields.io/github/stars/projectmesa/mesa?style=social&color=white)](https://github.com/projectmesa/mesa/stargazers)  
+- **[Mesa (`projectmesa/mesa`)](https://github.com/projectmesa/mesa)** [![GitHub_Stars](https://img.shields.io/github/stars/projectmesa/mesa?style=social&color=white)](https://github.com/projectmesa/mesa/stargazers)  
   Leading open-source agent-based modeling (ABM) framework in Python featuring browser-based visualization, spatial grids, network topologies, and batch scenario runners.
 
-- **[Project Chrono (`projectchrono/chrono`)](https://github.com/projectchrono/chrono)** [![GitHub stars](https://img.shields.io/github/stars/projectchrono/chrono?style=social&color=white)](https://github.com/projectchrono/chrono/stargazers)  
+- **[Project Chrono (`projectchrono/chrono`)](https://github.com/projectchrono/chrono)** [![GitHub_Stars](https://img.shields.io/github/stars/projectchrono/chrono?style=social&color=white)](https://github.com/projectchrono/chrono/stargazers)  
   High-performance open-source C++ multiphysics simulation engine supporting rigid/flexible multibody dynamics, granular terrain, and off-road wheeled/tracked vehicle twins.
 
-- **[OpenFOAM (`OpenFOAM/OpenFOAM-dev`)](https://github.com/OpenFOAM/OpenFOAM-dev)** [![GitHub stars](https://img.shields.io/github/stars/OpenFOAM/OpenFOAM-dev?style=social&color=white)](https://github.com/OpenFOAM/OpenFOAM-dev/stargazers)  
+- **[OpenFOAM (`OpenFOAM/OpenFOAM-dev`)](https://github.com/OpenFOAM/OpenFOAM-dev)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenFOAM/OpenFOAM-dev?style=social&color=white)](https://github.com/OpenFOAM/OpenFOAM-dev/stargazers)  
   Leading open-source Computational Fluid Dynamics (CFD) toolbox used in industrial and aerospace digital twins to simulate aerodynamics, heat transfer, and multiphase flows.
 
-- **[PyPSA (`PyPSA/PyPSA`)](https://github.com/PyPSA/PyPSA)** [![GitHub stars](https://img.shields.io/github/stars/PyPSA/PyPSA?style=social&color=white)](https://github.com/PyPSA/PyPSA/stargazers)  
+- **[PyPSA (`PyPSA/PyPSA`)](https://github.com/PyPSA/PyPSA)** [![GitHub_Stars](https://img.shields.io/github/stars/PyPSA/PyPSA?style=social&color=white)](https://github.com/PyPSA/PyPSA/stargazers)  
   Open-source toolbox for simulating and optimizing modern electrical power grids, renewable generation, battery storage, and sector-coupled energy twins.
 
-- **[Gazebo (`gazebosim/gz-sim`)](https://github.com/gazebosim/gz-sim)** [![GitHub stars](https://img.shields.io/github/stars/gazebosim/gz-sim?style=social&color=white)](https://github.com/gazebosim/gz-sim/stargazers)  
+- **[Gazebo (`gazebosim/gz-sim`)](https://github.com/gazebosim/gz-sim)** [![GitHub_Stars](https://img.shields.io/github/stars/gazebosim/gz-sim?style=social&color=white)](https://github.com/gazebosim/gz-sim/stargazers)  
   Industry-standard open-source 3D robotics and physical environment simulator offering high-fidelity physics, realistic sensor plugins (LiDAR, RGB-D, IMU), and native ROS 2 integration.
 
-- **[OpenModelica (`OpenModelica/OpenModelica`)](https://github.com/OpenModelica/OpenModelica)** [![GitHub stars](https://img.shields.io/github/stars/OpenModelica/OpenModelica?style=social&color=white)](https://github.com/OpenModelica/OpenModelica/stargazers)  
+- **[OpenModelica (`OpenModelica/OpenModelica`)](https://github.com/OpenModelica/OpenModelica)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenModelica/OpenModelica?style=social&color=white)](https://github.com/OpenModelica/OpenModelica/stargazers)  
   Complete open-source Modelica-based modeling and simulation environment for complex cyber-physical, mechanical, electrical, and thermal systems (open alternative to Simulink/Simscape).
 
-- **[Eclipse Ditto (`eclipse-ditto/ditto`)](https://github.com/eclipse-ditto/ditto)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-ditto/ditto?style=social&color=white)](https://github.com/eclipse-ditto/ditto/stargazers)  
+- **[Eclipse Ditto (`eclipse-ditto/ditto`)](https://github.com/eclipse-ditto/ditto)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-ditto/ditto?style=social&color=white)](https://github.com/eclipse-ditto/ditto/stargazers)  
   Flagship open-source IoT Digital Twin framework managing device state, twin hierarchies, access policies, and bidirectional search/event APIs between physical assets and digital backends.
 
-- **[GRID2OP (`rte-france/Grid2Op`)](https://github.com/rte-france/Grid2Op)** [![GitHub stars](https://img.shields.io/github/stars/rte-france/Grid2Op?style=social&color=white)](https://github.com/rte-france/Grid2Op/stargazers)  
+- **[GRID2OP (`rte-france/Grid2Op`)](https://github.com/rte-france/Grid2Op)** [![GitHub_Stars](https://img.shields.io/github/stars/rte-france/Grid2Op?style=social&color=white)](https://github.com/rte-france/Grid2Op/stargazers)  
   Open-source framework developed by RTE France for simulating sequential operational decisions and AI control agents on electrical transmission power grid twins.
 
-- **[Salabim (`salabim/salabim`)](https://github.com/salabim/salabim)** [![GitHub stars](https://img.shields.io/github/stars/salabim/salabim?style=social&color=white)](https://github.com/salabim/salabim/stargazers)  
+- **[Salabim (`salabim/salabim`)](https://github.com/salabim/salabim)** [![GitHub_Stars](https://img.shields.io/github/stars/salabim/salabim?style=social&color=white)](https://github.com/salabim/salabim/stargazers)  
   Open-source discrete-event simulation and 2D/3D animation library in Python inspired by Simula, ideal for modeling automated warehouses, cranes, and material handling systems.
 
-- **[JaamSim (`jaamsim/jaamsim`)](https://github.com/jaamsim/jaamsim)** [![GitHub stars](https://img.shields.io/github/stars/jaamsim/jaamsim?style=social&color=white)](https://github.com/jaamsim/jaamsim/stargazers)  
+- **[JaamSim (`jaamsim/jaamsim`)](https://github.com/jaamsim/jaamsim)** [![GitHub_Stars](https://img.shields.io/github/stars/jaamsim/jaamsim?style=social&color=white)](https://github.com/jaamsim/jaamsim/stargazers)  
   Full-featured open-source discrete-event simulation software with a modern 3D drag-and-drop graphical user interface, serving as a direct open alternative to Arena, Simio, and FlexSim.
 
-- **[Eclipse BaSyx (`eclipse-basyx/basyx-java-server-sdk`)](https://github.com/eclipse-basyx/basyx-java-server-sdk)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-basyx/basyx-java-server-sdk?style=social&color=white)](https://github.com/eclipse-basyx/basyx-java-server-sdk/stargazers)  
+- **[Eclipse BaSyx (`eclipse-basyx/basyx-java-server-sdk`)](https://github.com/eclipse-basyx/basyx-java-server-sdk)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-basyx/basyx-java-server-sdk?style=social&color=white)](https://github.com/eclipse-basyx/basyx-java-server-sdk/stargazers)  
   Open-source Industry 4.0 middleware implementing the Asset Administration Shell (AAS) standard for interoperable manufacturing and factory digital twins.
 
 - **[SimPy (GitLab)](https://gitlab.com/team-simpy/simpy)**  
